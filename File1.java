@@ -3,7 +3,8 @@ class File{
         System.out.println("Merge");
         int a=10;
         int b=20;
-        // 20 is update in feature branch
+        int c= 30;
+        //feature 3rd updated 30
         
     }
 }
